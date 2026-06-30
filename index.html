@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Group - TDF Tech</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="tdf-tech-logo">
+                <span class="logo-text">⚡ TDF Tech</span>
+            </div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#members">Members</a></li>
+                <li><a href="#settings">Settings</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>About Your WhatsApp Group</h2>
+            <p>This is your WhatsApp group's homepage.</p>
+            <p>Here, you can share updates, photos, and videos with your group members.</p>
+        </section>
+        <section id="members">
+            <h2>Group Members</h2>
+            <ul id="member-list">
+                <li id="admin">Admin: None</li>
+            </ul>
+        </section>
+        <section id="settings">
+            <h2>Group Settings</h2>
+            <button id="add-member-button" onclick="addMember()">Add Member</button>
+            <button id="delete-member-button" onclick="deleteMember()">Delete Member</button>
+            <button id="update-settings-button" onclick="updateSettings()">Update Settings</button>
+        </section>
+    </main>
+    <footer>
+        <p>⚡ Powered by TDF Tech ⚡</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
